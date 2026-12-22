@@ -1,0 +1,6 @@
+{
+  "name": "Bangla Life",
+  "description": "Offline 3D Open World Bangladesh Life Simulator featuring Green Village, River Side, Small Town, drivable vehicles, missions, property, business, banking, day-night cycle, weather, and Bangla + English support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

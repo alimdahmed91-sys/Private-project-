@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Bangla Life</string>
+    <string name="cd_pause_menu">Pause menu</string>
+    <string name="cd_phone_menu">Smartphone menu</string>
+    <string name="cd_camera_toggle">Toggle camera view</string>
+    <string name="cd_jump">Jump</string>
+    <string name="cd_sprint">Run</string>
+    <string name="cd_interact">Interact</string>
+    <string name="cd_accelerate">Accelerate</string>
+    <string name="cd_brake">Brake or reverse</string>
+    <string name="cd_exit_vehicle">Exit vehicle</string>
+    <string name="cd_language">Switch language</string>
+</resources>
